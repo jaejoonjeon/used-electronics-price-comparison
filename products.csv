@@ -1,0 +1,21 @@
+# Edit this list freely. exclude / allow: words separated by spaces.
+# exclude rules out other models; allow keeps a default-excluded word (e.g. "case" for earbuds).
+# category: phone, tablet, laptop, headphones or gaming. eBay is searched only in that category.
+# min_price: eBay listings priced below this (USD) are dropped as accessories or parts.
+query,exclude,allow,category,min_price
+iPhone 15 Pro 256GB,max,,phone,200
+iPhone 15 128GB,pro plus,,phone,150
+iPhone 14 128GB,pro plus,,phone,100
+iPhone 13 128GB,pro mini,,phone,80
+Galaxy S24 128GB,ultra plus fe s24+,,phone,80
+Pixel 8 128GB,pro 8a,,phone,60
+Pixel 8 Pro 128GB,,,phone,100
+iPad 10th 64GB,air pro mini cellular 5g lte 4g unlocked a2757 a2777 a3162,,tablet,100
+iPad Air M2 128GB,pro cellular 5g lte 4g unlocked 13 13in 13inch,,tablet,200
+MacBook Air M2 8GB 256GB,15 15in 15inch 16gb 24gb 2023,,laptop,250
+MacBook Air M3 8GB 256GB,15 15in 15inch 16gb 24gb,,laptop,350
+MacBook Air M3 16GB 256GB,15 15in 15inch 8gb 24gb,,laptop,400
+AirPods Pro 2,left right only 1st,case,headphones,50
+Sony WH-1000XM5,earbuds pads earpads cushions only,case,headphones,90
+Nintendo Switch OLED,lite,case,gaming,100
+Steam Deck OLED 512GB,,case,gaming,250
